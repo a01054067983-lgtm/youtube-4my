@@ -1,0 +1,11 @@
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+package/
+*.spec
+sangwon_keys.txt
+결과/
+smoke/
