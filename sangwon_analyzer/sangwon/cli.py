@@ -108,7 +108,17 @@ def run(args: argparse.Namespace) -> dict[str, Path]:
     return paths
 
 
+def use_utf8_output() -> None:
+    """Windows 에서 출력이 파일·파이프로 갈 때 기본 인코딩(cp1252 등)이 한글을 못 쓰는 문제를 막는다."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main(argv=None) -> int:
+    use_utf8_output()
     args = parse_args(argv)
     try:
         run(args)

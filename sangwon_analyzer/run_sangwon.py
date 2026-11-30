@@ -10,8 +10,10 @@ if __name__ == "__main__":
         from sangwon.cli import main
 
         sys.exit(main())
+    from sangwon.cli import use_utf8_output
     from sangwon.interactive import main, pause_and_exit
 
+    use_utf8_output()
     try:
         code = main()
     except KeyboardInterrupt:
