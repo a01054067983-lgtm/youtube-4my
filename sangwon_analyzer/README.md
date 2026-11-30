@@ -12,7 +12,15 @@
 7. SWOT (데이터 규칙 기반 초안)
 8. 데이터 출처 및 한계
 
-## 설치
+## Windows 실행 파일 (sangwon.exe)
+
+파이썬 없이 쓰려면 `sangwon.exe` 를 더블클릭하세요. 질문(지역, 반경, 파일)에 답하면 보고서를 만들어 브라우저로 엽니다.
+결과는 exe 옆 `결과\지역이름_반경m` 폴더에 저장됩니다. 자세한 내용은 `사용법.txt` 를 보세요.
+
+exe 는 GitHub Actions(`.github/workflows/build-sangwon-exe.yml`)가 Windows 에서 빌드합니다.
+저장소의 Actions 탭 → 「Build sangwon Windows exe」 → 최근 실행 → Artifacts 의 `sangwon-windows` 를 내려받으세요.
+
+## 설치 (파이썬으로 실행할 때)
 
 ```bash
 pip install -r requirements.txt
